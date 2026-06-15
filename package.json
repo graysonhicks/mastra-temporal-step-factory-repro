@@ -1,0 +1,22 @@
+{
+  "name": "mastra-temporal-step-factory-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for @mastra/temporal prebuild missing factory-created step activities.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "repro": "tsx scripts/repro.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "1.42.0",
+    "@mastra/temporal": "0.1.13",
+    "zod": "4.1.13"
+  },
+  "devDependencies": {
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
